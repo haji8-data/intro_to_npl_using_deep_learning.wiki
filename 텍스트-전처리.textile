@@ -46,6 +46,12 @@ Padding | 패딩 :
 One-Hot Encoding | 원-핫 인코딩 : 
 Splitting Data | 데이터의 분리 : 
 
+MLP LAYER TALK :"https://tykimos.github.io/2017/01/27/MLP_Layer_Talk/":MLP_LAYER
+axon | 축삭돌기 : 팔처럼 몸체에서 뻗어나와 다른 뉴런의 수상돌기와 연결
+dendrite | 수상돌기 : 다른 뉴런의 축삭 돌기와 연결되며, 몸체에 나뭇가지 형태에 붙어 있다.
+synapse | 시냅스 : 축사돌기와 수상돌기가 연결된 지점. 여기서 한 뉴런이 다른 뉴런으로 신호가 전달
+
+
 Bag of Words(BoW) | =단어들의 가방 : 단어들의 출연빈도(frequency)를 수치화 하는 표현방법
 Document-Term Matrix(DTM) | 문서 단어 행렬 : 
 Term Frequency-Inverse Document Frequency(TF-IDF) : 
@@ -58,7 +64,7 @@ Linear Regression | 선형 회귀 :
 Logistic Regression | 이진 분류 : 
 Softmax Regression | 소프트맥스 회귀 : 
 
-Perceptron | 퍼센트론 : 
+Perceptron | 퍼셉트론 : 
 Artificial Neural Network | 인공 신경망 : 
 BackPropagation | 역전파 : 
 OverFitting | 과적합 : 
@@ -67,10 +73,23 @@ Gradient Vanishing | 기울기 소실 :
 MultiLayer Percetron | 다층 퍼셉트론 : 
 Neural Network Language Model (NMLM) | 피드 포워드 신경망 언어 모델 : 
 
-Recurrent Neural Network | 순환 신경망 : 
-Long Short-Term Meomory (LSTM) | 장단기 메모리 : 
+
+Recurrent Neural Network(RNN) | 순환 신경망 : 히든 노드가 방향을 가진 엣지로 연결되어 순환구조(directed cycle)를 이루는 인공 신경망. 음성, 문자등 순차적으로 등장하는 데이터 처리에 적합한 모델 
+Convolutional Neural Networks (CNN) | : 
+Long Short-Term Meomory (LSTM) | 장단기 메모리 : RNN의 히든 status에 cell-state를 추가한 구조
 Gated Recurrent Unit (GRU) | 게이트 순환 유닛 : 
-Recurrent Neural Network(RNN) : 
+forward, backward compute pass : 
+activation function | 활성함수 : 
+tanh | 하이퍼볼릭 탄젠트 : 
+forward propagation | 순전파 : 
+back propagation | 역전파 : 
+shared weights | : 
+| 그래디언트 :  
+vanishing gradient problem | : 
+Hadamard product | : 
+| 시그모이드 함수 : 
+| 하이퍼볼릭탄젠트 함수 :
+
 
 Word Embedding | 워드 임베딩 : 
 Word3Vec | 워드투벡터 : 
@@ -99,8 +118,40 @@ CART tree
 
 Lucene | 루씬 : 
 
-
 KNN 
 행렬분석
 콜드 스타트
 nrc-emotion-lexicon
+몬테카를로 트리 탐색: 
+
+
+supervised Learning | 지도학습: 컴퓨터에게 정답(Label)이 무엇인지 알려주면서 컴퓨터를 학습을 하는 방법, 정답 집합을 확보하고 학습
+classification | 분류 : 주어진 데이터를 정해진 카테고리에 따라 분류하는 문제
+Binary Classification | 이진 분류 : 예, 아니오로 구분될 수 있는 분류
+Multi-label Classification | : 두개 이상으로 구분 될 수 있는 분류
+kNN : 
+Naive Bayes : 
+Support Vector : 
+Machine Decision : 
+Regression | 회기 : 어떤 데이터들의 특징(Feature)을 기준으로 연속된 값(graph)을 예측하는 문제
+Linear Regression : 
+Locally Weighted Linear : 
+Ridga : 
+Lasso : 
+
+BERT
+
+Unsupervised Learning | 비지도 학습 : 정답을 알려주지 않고 비슷한 데이터를 군집화 하여, 미래를 예측하는 학습 방법. 라벨링이 되어있지 않은 데이터로부터 패턴이나 형태를 찾아야하기 때문에 어려우며, 지도학습에서 적절한 특징을 찾아내기 위한 전처리 방법으로 주로 쓰임
+
+Clustering | 클러스터링 : 
+Dimentionality Reduction | 차원 축소 : 
+Hidden Markov Model :  
+K Means : 
+Density Estimation : 
+Exception Maximization : 
+Pazen Window : 
+DBSCAN : 
+
+
+
+
