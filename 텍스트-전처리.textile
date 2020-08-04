@@ -75,6 +75,7 @@ Neural Network Language Model (NMLM) | 피드 포워드 신경망 언어 모델 
 
 
 Recurrent Neural Network(RNN) | 순환 신경망 : 히든 노드가 방향을 가진 엣지로 연결되어 순환구조(directed cycle)를 이루는 인공 신경망. 음성, 문자등 순차적으로 등장하는 데이터 처리에 적합한 모델 
+HRNN | : 
 Convolutional Neural Networks (CNN) | : 
 Long Short-Term Meomory (LSTM) | 장단기 메모리 : RNN의 히든 status에 cell-state를 추가한 구조
 Gated Recurrent Unit (GRU) | 게이트 순환 유닛 : 
