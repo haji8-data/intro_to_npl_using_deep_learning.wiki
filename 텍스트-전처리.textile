@@ -7,6 +7,10 @@ natural language processing | 자연어 처리 : 자연어의 의미를 분석�
 질의 응답 시스템 : 
 챗봇 : 
 
+Artificial Intelligence | 인공지능 : 인간의 지능이 갖고 있는 기능을 갖춘 컴퓨터 시스템, 인간의 지능을 기계등에 인공적으로 구현한 것
+Machine Learning | 머신러닝/ 기계학습 : 인공지능의 한 분야, 컴퓨터가 학습 할 수 있도록 하는 알고리즘과 기술을 개발하는 분야
+Deep Learning | 딥러닝 : 여러 비선형 변환기법의 조합을 통해 높은 수준의 추상화(다량의 복잡한 자료들에서 핵심적인 내용만 추려내는 작업)을 시도하는 기계학습 알고리즘의 집합
+
 Tensorflow | 텐서플로우 : 구글이 2015년에 공개한 머신 러닝 오픈소스 라이브러리
 Keras | 케라스 : 텐서플로우에 대한 추상화된 API를 제공
 Gensim | 젠심 : 머신러닝을 사용하여, 토픽 모델링과 자연어 처리 등을 수행할 수 있게 해주는 오픈 소스 라이브러리 (토픽 모델링, Word2Vec)
@@ -43,9 +47,11 @@ Word Cloud : word 시각화 방법중 하나 단어의 사용 빈도수에 따�
 Stopword | 불용어 : 
 Regular Expression | 정규 표현식 : 
 Padding | 패딩 : 
+One-Hot Vector | : 하나의 차원만 1이고 나머지 모든 차원들은 0으로 채워진 벡터
 One-Hot Encoding | 원-핫 인코딩 : 
 Splitting Data | 데이터의 분리 : 
 
+Multi-Layer Perceptron | 다층 퍼셉트론 : 
 MLP LAYER TALK :"https://tykimos.github.io/2017/01/27/MLP_Layer_Talk/":MLP_LAYER
 axon | 축삭돌기 : 팔처럼 몸체에서 뻗어나와 다른 뉴런의 수상돌기와 연결
 dendrite | 수상돌기 : 다른 뉴런의 축삭 돌기와 연결되며, 몸체에 나뭇가지 형태에 붙어 있다.
@@ -54,7 +60,13 @@ synapse | 시냅스 : 축사돌기와 수상돌기가 연결된 지점. 여기�
 
 Bag of Words(BoW) | =단어들의 가방 : 단어들의 출연빈도(frequency)를 수치화 하는 표현방법
 Document-Term Matrix(DTM) | 문서 단어 행렬 : 
-Term Frequency-Inverse Document Frequency(TF-IDF) : 
+Term Frequency-Inverse Document Frequency(TF-IDF) : 해당문서에는 자주 출연하지만, 다른 문서에는 많이 안나오는 중요한 단어를 찾기 위한 방법. TF 곱하기 IDF (실제로는 조금 더 복잡하게 사용) "https://ko.wikipedia.org/wiki/Tf-idf":wiki
+Term Frequency | : 문서에서 해당 단어가 얼마나 나왔는지를 나타내는 단어 
+Document Frequency | 문서 빈도: 전체 문서들에서 몇개의 문서에 나타나는 지에 대한 값
+Inverse Document Frequency | 역문서 빈도: DF의 역수 = 전체문서 수 / (해당 단어가 나타난 문서 수 + 1 ), 분모가 0이 되지 않기 위해 해당 단어가 나타난 문서의 수 + 1 로 사용한다.
+
+Measuring similarity | : 
+
 
 Cosine Similarity | 코사인 유사도 : 
 Latent Dirichlet Allocation (LDA)| 잠재 디리클레 할당 : 
@@ -67,18 +79,54 @@ Softmax Regression | 소프트맥스 회귀 :
 Perceptron | 퍼셉트론 : 
 Artificial Neural Network | 인공 신경망 : 
 BackPropagation | 역전파 : 
+BackPropagation Through Time(BPTT) | : 
 OverFitting | 과적합 : 
 Gradient Vanishing | 기울기 소실 : 
+
+Probability | 확률 : 
+Likelihood | 가능도 : 
+Accuracy | 정확도 : (True Positive + True Negative) / Total Population
+Recall | : True Positive / (True Positive + False Positive ) 스팸메일인데 스팸메일이라 맞춘수(TP) / (스팸메일인데 스팸메일이라 맞춘수(TP) + 스팸메일이 아닌데 스팸메일이라 맞춘수 (FP))
+Precision | : True Positive / (True Positive + False Negative ) 스팸메일인데 스팸메일이라 맞춘수(TP) / (스팸메일인데 스팸메일이라 맞춘수(TP) + 스팸메일인데 스팸메일이 아니라고 맞춘수 (FN))
+Miss Rate | : 
+Sensitivity | : 
+Specificity | : 
+Fall-out | : 
+F1 Score | : 
+True Positive (TP)| : 예측모델 = 참, 실제 = 참
+True Negative (TN)| : 예측모델 = 거짓 , 실제 = 거짓
+False Positive (FP)| : 예측 모델은 거짓이지만, 실제 값은 참
+False Negative (FN)| : 예측 모델은 참이지만, 실제값은 거짓
+
+Prior | 사전 확률 : 아무런 단서가 없을때 각 용의자가 범인인 확률 
+Posterior | 사후확률 : 새로운 단서가 발견되었을 때 업데이트된 새로운 확률 분호
+
+Probability Density Function (PDF) | 확률밀도함수 : 특정 구간에 속할 확률
+Normal Distribution | 정규분포 : 
+Standard Normal Distribution | 표준정규분포 : 
+Maximum Likelihood Estimator (MLE) | 최대가능도 추정량 : 
 
 MultiLayer Percetron | 다층 퍼셉트론 : 
 Neural Network Language Model (NMLM) | 피드 포워드 신경망 언어 모델 : 
 
+Artificial Neural Network(ANN) | 인공신경망 : 사람의 신경망 원리와 구조를 모방하여 만든 기계학습 알고리즘. 인간의 뇌에서 뉴런들이 어떤 신호, 자극 등(Input Data)을 받고, 그 자극이 어떠한 임계값(threshold/ weight)을 넘어서면 결과 신호(Output Data)를 전달하는 과정에서 착안 
+Deep Neural Network(DNN) | : 은닉층을 2개 이상 지닌 학습 방법 
 
-Recurrent Neural Network(RNN) | 순환 신경망 : 히든 노드가 방향을 가진 엣지로 연결되어 순환구조(directed cycle)를 이루는 인공 신경망. 음성, 문자등 순차적으로 등장하는 데이터 처리에 적합한 모델 
+
+Hidden Layer | 은닉층 : 
+Recurrent Neural Network(RNN) | 순환 신경망 : 순차적인 데이터 학습에 특화된 인공신경망의 한 종류. 히든 노드가 방향을 가진 엣지로 연결되어 순환구조(directed cycle)를 이루는 인공 신경망. 음성, 문자등 순차적으로 등장하는 데이터 처리에 적합한 모델 
+Feed-Foward Neural Networks (FFNets) | : 데이터를 입력하면 연산이 입력층에서 은닉층을 거쳐 출력층까지 차근차근 진행되고 이 과정에서 입력 데이터는 모든 노드를 단 한번씩 지나감.
+Sequential Data | 순차적인 데이터 : 
+Long-Term Dependency | 장기 의존성 : 
+
 HRNN | : 
-Convolutional Neural Networks (CNN) | : 
+Convolutional Neural Networks (CNN) | 합성곱신경망 : 데이터의 특징을 추출하여 특징들의 패턴을 파악하는 구조, Convolution Layer와 Pooling Layer를 복합적으로 구성하여 알고리즘을 개발. 정보추출, 문장분류, 얼굴인식 등의 분야에서 주로 사용
+Convolution | : 압축과정; 데이터의 특징을 추출하는 과정, 데이터에 각 성분의 인접 성분들을 조사해 특징을 파악하고 파악한 특징을 한장(Convolution Layer)으로 도출 시키는 과정
+Pooling | : Convolution 과정을 거친 레이어의 사이즈를 줄여주는 과정, 데이터의 사이즈를 줄이고, 노이즈를 상쇄시키고 미세한 부분에서 일관적인 특징을 제공
 Long Short-Term Meomory (LSTM) | 장단기 메모리 : RNN의 히든 status에 cell-state를 추가한 구조
+
 Gated Recurrent Unit (GRU) | 게이트 순환 유닛 : 
+Graph Convolitional Networks(GCN) | : 
 forward, backward compute pass : 
 activation function | 활성함수 : 
 tanh | 하이퍼볼릭 탄젠트 : 
@@ -87,9 +135,32 @@ back propagation | 역전파 :
 shared weights | : 
 | 그래디언트 :  
 vanishing gradient problem | : 
+Gradient Descent Variants | : 
+Batch Gradient Descent(vanila Gradient Descent) | : 
+Stochastic Gradient Descent (SGD)| : 
+Mini-batch Gradient Descent | : 
+Momentum | : 
+Nesterov Accelerated Gradient (NAG) | : 
+Adagrad | : 
+Adadelta | : 
+RMSprop | : 
+Adaptive Moment Estimation (Adam) | : 
+AdaMax | : 
+Nadam | : 
+Hogwild | : 
+Downpour SGD | : 
+Delay-tolerant Algorithms for SGD | : 
+Elastic Averaging SGD | : 
+Shuffling and Curriculum Learning | : 
+Early Stopping | : 
+Gradient noise | : 
+a
+Exploding Gradient | : 
+Derivatives | : 
 Hadamard product | : 
-| 시그모이드 함수 : 
-| 하이퍼볼릭탄젠트 함수 :
+Sigmoid | 시그모이드 함수 : 
+Hyperbolic Tangent | 하이퍼볼릭탄젠트 함수 : 
+RNN with Rectified Linear Unit (ReLU) | : 
 
 
 Word Embedding | 워드 임베딩 : 
@@ -112,19 +183,37 @@ Neural Machine Translation | 기계 번역 :
 Sequence-to-Sequence (seq2seq) | 시퀀스-투-시퀀스 : 
 BLEU Score (Bilingual Evaluation ;
 
-Markov Decision Process (MDP) | 마르코브 결정과정 : 
+Markov Decision Process (MDP) | 마르코브 결정과정 :
+Markov Property | 마르코프 속성 : 현재가 주어진다면, 미래는 과거에 대해 독립적이다.
+Markov Process; Markov Chain | 마르코프 프로세스 :  
+Bellman Equation | : 
+Monte-Carlo Evaluation | 몬테카를로 측정 : 
+| 몬테카를로 트리 탐색: 
+Temporal-Differance Learning | 시간차 학습 : 
 Decision Tree | 의사결정 나무 : 
+Splitting Rule | 분리기준 : 목표변수의 분포를 가장 잘 구별하는 기준
+| 카이제곱검정 : 
+Impurity | 불순도 : 얼마나 다양한 범주들의 객체들이 포함되어 있는가
+| 지니계수 : 
+| 엔트로피 지수 : 
+Gini Impurity | 지니 불순도 : 
+Stopping Rule | 정지 기준 : 더이상 분리가 되지 않는 경우 끝낼 수 있도록 규칙을 정한다. 더이상 불순도가 떨어지지 않는 경우 끝낸다.
+Pruning | 가지치기 : 의사 결정 나무가 점점 깊어질 수록 오버피팅의 위험이 있다. 적절하지 않는 조금은 불필요한 마디들을 제거하는 과정이 필요
 splitting Rule | 
-CART tree
-
-Lucene | 루씬 : 
+Classification And Regression Tree (CART) : Binary Split=이진분류 트리, 
+ID Tree : 
+C4.5 Tree : 
+C5.0 Tree : 
+Lucene | 루씬 :
+ 
+Conv Nets : 
 
 KNN 
 행렬분석
 콜드 스타트
 nrc-emotion-lexicon
-몬테카를로 트리 탐색: 
-
+Reinforcement Learning (RL) | 강화학습 : 
+Optimal Control | 최적제어 : 
 
 supervised Learning | 지도학습: 컴퓨터에게 정답(Label)이 무엇인지 알려주면서 컴퓨터를 학습을 하는 방법, 정답 집합을 확보하고 학습
 classification | 분류 : 주어진 데이터를 정해진 카테고리에 따라 분류하는 문제
@@ -142,6 +231,8 @@ Lasso :
 
 BERT
 
+
+
 Unsupervised Learning | 비지도 학습 : 정답을 알려주지 않고 비슷한 데이터를 군집화 하여, 미래를 예측하는 학습 방법. 라벨링이 되어있지 않은 데이터로부터 패턴이나 형태를 찾아야하기 때문에 어려우며, 지도학습에서 적절한 특징을 찾아내기 위한 전처리 방법으로 주로 쓰임
 
 Clustering | 클러스터링 : 
@@ -153,6 +244,33 @@ Exception Maximization :
 Pazen Window : 
 DBSCAN : 
 
+ensemble | 앙상블 기법 : 동일한 학습 알고리즘을 사용해 여러 모델을 학습하는 기법
+Single Learner | 단일 학습기 : 
+Weak Learner | : 최종적인 결과물보다 상대적으로 정확하지 않은 결과를 보이는 learner
+Learner | : 특정한 데이터를 이용해 인스턴스화 한 모델 
+랜덤 포레스트 : 
+XGBoost : 
+Bagging ; Bootstrap Aggregating : 기본 데이터를 샘플링하여, n개의 데이터 셋을 만들어 n개의 모델을 학습시키고 최종 결과를 집계하는 방법. 병렬적, 빠름
+aggregation | 집계 : 
+Boosting ; Adapted Boost : 첫번째 모델이 기본 데이터 셋을 그대로 학습하고, 다음 모델은 전체 데이터를 학습하되, 첫번째 모델이 맞추지 못한 데이터에 더 큰 중점을 두고 학습을 반복. 맞추기 어려운 문제를 맞추는 데 특화. 직렬적, 느림, 정확도가 높지만 outlier에 취약
+Outlier : 잘못 평가된 값
+Stacking : 서로 다른 모델을 조합해 최고의 성능을 내는 것으로 SVM, RandomForest, KNN등 다양한 알고리즘을 사용할 수 있고 조합을 통해 장점은 취하고 약점은 보완.
+
+Root Mean Squared Error(RMSE) | : 
+Mean Absolute Percentage Error (MAPE) | : 
+Mean Absolute Scaled Error (MASE) | : 
+
+Iterative Optimizetion Algorithm | 반복 최적화 알고리즘 : 
 
 
+
+Learning To Rank (LTR) | : 검색어를 기반으로 이상적인 검색 순위를 만드는 것
+Top-K : 단순 검색 쿼리를 이용하여 상위 문서를 추출
+RE-rank : TOP-K 결과에 대해 랭킹 모델 적용
+MART : 
+LambdaMART : 
+RankLib : 
+SVN based models : 
+SVN RANK : 
+Linear models :
 
