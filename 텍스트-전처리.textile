@@ -24,7 +24,7 @@ Pandas | 판다스 : 파이썬 데이터 처리를 위한 라이브러리. Serie
 Series | 시리즈 : 1차원 배열의 값에 각 값에 대응되는 인덱스를 부여할 수 있는 구조. pd.Series([17000, 18000, 1000, 5000], index=["피자", "치킨", "콜라", "맥주"])
 DataFrame | 데이터프레임 : 행과 열을 가지는 자료구조. 행방향 인덱스(index)와 열방향 인덱스(column)가 존재. 
 Numpy | 넘파이 : 
-corput | 말뭉치 : 자연어 분석 작업을 위해 만든 샘플 문서 집합
+corpus | 코퍼스/말뭉치 : 자연어 분석 작업을 위해 만든 샘플 문서 집합
 token | 토큰 : 긴 문자열을 분석을 위한 작은 단위로 나눈 문자열 단위 (문장, 단어 등)
 Tokenization | 토큰화 : 문자열을 토큰으로 나누는 작업 
 morpheme | 형태소 : 일정한 의미가 있는 가장 작은 말의 단위
@@ -119,7 +119,7 @@ Feed-Foward Neural Networks (FFNets) | : 데이터를 입력하면 연산이 입
 Sequential Data | 순차적인 데이터 : 
 Long-Term Dependency | 장기 의존성 : 
 
-HRNN | : 
+Hierarchical RNN (HRNN) | : 
 Convolutional Neural Networks (CNN) | 합성곱신경망 : 데이터의 특징을 추출하여 특징들의 패턴을 파악하는 구조, Convolution Layer와 Pooling Layer를 복합적으로 구성하여 알고리즘을 개발. 정보추출, 문장분류, 얼굴인식 등의 분야에서 주로 사용
 Convolution | : 압축과정; 데이터의 특징을 추출하는 과정, 데이터에 각 성분의 인접 성분들을 조사해 특징을 파악하고 파악한 특징을 한장(Convolution Layer)으로 도출 시키는 과정
 Pooling | : Convolution 과정을 거친 레이어의 사이즈를 줄여주는 과정, 데이터의 사이즈를 줄이고, 노이즈를 상쇄시키고 미세한 부분에서 일관적인 특징을 제공
@@ -165,6 +165,12 @@ RNN with Rectified Linear Unit (ReLU) | :
 
 Word Embedding | 워드 임베딩 : 
 Word3Vec | 워드투벡터 : 
+Continuous Bag Of Words (CBOW) | : 주변에 있는 단어를 가지고, 중간에 있는 단어들을 예측
+sliding window | : 
+center word | 중심 단어 : 
+context word | 주변 단어 : 
+window | : 중심 단어를 예측하기 위해 앞, 뒤로 몇개의 단어를 볼지 정하는 것
+Skip-Gram | : 중간에 있는 단어로 주변 단어들을 예측
 Glove | 글로브 : 
 Embeddings from Language Model (ELMo) : 
 
@@ -204,8 +210,12 @@ Classification And Regression Tree (CART) : Binary Split=이진분류 트리,
 ID Tree : 
 C4.5 Tree : 
 C5.0 Tree : 
-Lucene | 루씬 :
- 
+Apache Lucene | 루씬 : 색인과 검색 기능을 제공하는 자바 언어로 만들어진 오픈소스 정보검색 라이브러리
+Apache Solr | : Lucene을 기반으로 검색 서비스를 위한 다양한 기능들이 포함되어 만들어진 오픈소스 검색엔진 솔루션, 장문 데이터 검색을 위한 솔루션, 느리다
+Elasticsearch | : 단문 데이터 검색을 위한 솔루션, 빠르다
+Apache Nutch | : lucene을 기반으로 만들어진 웹 크롤러 솔루션
+
+
 Conv Nets : 
 
 KNN 
@@ -268,6 +278,7 @@ Iterative Optimizetion Algorithm | 반복 최적화 알고리즘 :
 
 Learning To Rank (LTR) | : 검색어를 기반으로 이상적인 검색 순위를 만드는 것
 Top-K : 단순 검색 쿼리를 이용하여 상위 문서를 추출
+Top-k retrieval | : 
 RE-rank : TOP-K 결과에 대해 랭킹 모델 적용
 Multiple Additive Regression Tree (MART) : 
 LambdaMART : 
@@ -275,4 +286,37 @@ RankLib :
 SVN based models : 
 SVN RANK : 
 Linear models :
+
+Vector Space Model : 
+Probabilistic Ranking Model | : 
+Language Model Based IR | : 
+Simple smoothing | : 
+LDA | : 
+Learning-to-Rank | : 
+nDCG | : 
+Ranking SVM | : 
+Gradient Boosted Regression Tree(GBRT) | : 
+LR | :
+
+Sequence Labeling | : 
+Word Segmentation | : 
+Named Entitu Tagging | : 
+Information Extraction | : 
+HMM : 
+MEMM : 
+CRF : 
+Diversity | : 
+Novelty factor | : 
+
+
+KoNLPy | 코엔엘파이 : 한국어 정보처리를 위한 파이썬 패키지
+
+Apriori | : 
+Collaboration Filtering (CF) | : 
+FPGroth | : 
+Matrix Factorization | : 유저-상품 데이터만 가지고 숨겨진 정보들(카테고리, 검색어, 이전에 본 상품 등)을 표현 하는 알고리즘으로 입력데이터로 유저-상품만 사용가능
+item2Vec | : 
+Wide & Deep Model | : 
+Factorization Machine | :  유저-상품 데이터 만이 아니라 side-feature을 입력하여 학습이 가능
+Reinforcement Learning | : 
 
