@@ -320,3 +320,5 @@ Wide & Deep Model | :
 Factorization Machine | :  유저-상품 데이터 만이 아니라 side-feature을 입력하여 학습이 가능
 Reinforcement Learning | : 
 
+
+노리의 버그? 최장일치 버그 : 
