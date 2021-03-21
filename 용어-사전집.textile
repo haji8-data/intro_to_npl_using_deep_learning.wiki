@@ -322,3 +322,5 @@ Reinforcement Learning | :
 
 
 노리의 버그? 최장일치 버그 : 
+
+Speech-to-text (STT) | 음성인식 : 
