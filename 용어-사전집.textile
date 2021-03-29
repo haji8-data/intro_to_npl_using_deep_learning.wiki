@@ -311,7 +311,7 @@ Novelty factor | :
 
 KoNLPy | 코엔엘파이 : 한국어 정보처리를 위한 파이썬 패키지
 
-Apriori | : 
+Apriori | : 연관규칙분석
 Collaboration Filtering (CF) | : 
 FPGroth | : 
 Matrix Factorization | : 유저-상품 데이터만 가지고 숨겨진 정보들(카테고리, 검색어, 이전에 본 상품 등)을 표현 하는 알고리즘으로 입력데이터로 유저-상품만 사용가능
@@ -324,3 +324,15 @@ Reinforcement Learning | :
 노리의 버그? 최장일치 버그 : 
 
 Speech-to-text (STT) | 음성인식 : 
+
+
+Market Basket Analysis | 장바구니 분석 : 소비자들의 구매이력 데이터를 토대로 "X 아이템을 구매하는 고객들은 Y 아이템 역시 구매할 가능성이 높다"는 식의 결론을 내는 알고리즘
+Antecedent | 조건절 : 
+Consequent | 결과절 : 
+Item set | 아이템 집합 : 
+mutually exclusive | 상호배반 : 
+support | 지지도 : 
+confidence | 신뢰도 : 
+lift | 향상도 : 
+
+
