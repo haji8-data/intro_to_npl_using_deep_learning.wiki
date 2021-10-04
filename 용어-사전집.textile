@@ -76,7 +76,7 @@ Linear Regression | 선형 회귀 :
 Logistic Regression | 이진 분류 : 
 Softmax Regression | 소프트맥스 회귀 : 
 
-Perceptron | 퍼셉트론 : 
+Perceptron | 퍼셉트론 : 기초 신경망
 Artificial Neural Network | 인공 신경망 : 
 BackPropagation | 역전파 : 
 BackPropagation Through Time(BPTT) | : 
