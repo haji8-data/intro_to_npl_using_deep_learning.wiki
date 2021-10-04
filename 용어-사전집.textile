@@ -298,6 +298,10 @@ Ranking SVM | :
 Gradient Boosted Regression Tree(GBRT) | : 
 LR | :
 
+spectral learning | 스펙트럴 러닝 : 
+support vector machine (SVM) | 서포트 벡터 머신 : 
+convex optimization | 블록 최적화 : 구
+
 Sequence Labeling | : 
 Word Segmentation | : 
 Named Entitu Tagging | : 
